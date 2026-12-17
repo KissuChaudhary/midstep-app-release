@@ -14,7 +14,7 @@ This release is unsigned, so Windows may show an unknown publisher warning. Each
 Get-FileHash .\Midstep-0.1.0-Setup.exe -Algorithm SHA256
 ```
 
-After launch, hover over the notch or press **Ctrl + Alt + K** to find a tool. In the app, **Settings → About → Check for updates** looks for a newer build here.
+After launch, hover over the notch or press **Ctrl + Alt + K** to find a tool. In the app, **Settings → System → Updates** looks for a newer build here.
 
 ## Your data
 
